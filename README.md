@@ -1,16 +1,16 @@
 🐍 InternNova Week 1 — Python Fundamentals for Data Analytics
 
-<p align="center">
-  <strong>A Practical Python Programming Assignment</strong>
-  <br>
-  Data Analytics Internship Program @ InternNova
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/IDE-VS%20Code-blue?logo=visualstudiocode&logoColor=white" alt="VS Code">
-  <img src="https://img.shields.io/badge/Domain-Data%20Analytics-green" alt="Data Analytics">
-  <img src="https://img.shields.io/badge/Week-01-orange" alt="Week 1">
-  <img src="https://img.shields.io/badge/Status-Completed-success" alt="Completed">
-</p>---
+A Practical Python Programming Assignment
+
+Data Analytics Internship Program @ InternNova
+
+"Python" (https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+"VS Code" (https://img.shields.io/badge/IDE-VS%20Code-blue?logo=visualstudiocode&logoColor=white)
+"Data Analytics" (https://img.shields.io/badge/Domain-Data%20Analytics-green)
+"Week 1" (https://img.shields.io/badge/Week-01-orange)
+"Completed" (https://img.shields.io/badge/Status-Completed-success)
+
+---
 
 📌 Project Overview
 
@@ -321,8 +321,6 @@ Thanks to InternNova for providing the opportunity to strengthen Python programm
 
 ---
 
-<p align="center">
-  <strong>Built with Python 🐍 | Learning by Doing 🚀</strong>
-  <br>
-  <em>InternNova Week 1 — Python Fundamentals for Data Analytics</em>
-</p>
+Built with Python 🐍 | Learning by Doing 🚀
+
+InternNova Week 1 — Python Fundamentals for Data Analytics
