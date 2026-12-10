@@ -1,6 +1,6 @@
 <h1><b>🐍 InternNova Week 1 — Python Fundamentals for Data Analytics</b></h1><h2><b>A Practical Python Programming Assignment</b></h2>Data Analytics Internship Program @ InternNova
 
-<h1><b>"A hands-on Week 1 Python repository built and tested from scratch by Nishant Tyagi (B.Tech CSE, SCET Ghaziabad) to build a strong programming foundation for Data Analytics."</b></h1>
+"A hands-on Week 1 Python repository built and tested from scratch by Nishant Tyagi (B.Tech CSE, SCET Ghaziabad) to build a strong programming foundation for Data Analytics."
 
 <hr><h1><b>📌 PROJECT OVERVIEW</b></h1>InternNova Week 1 — Python Fundamentals for Data Analytics is a collection of hands-on Python programs developed as part of the Data Analytics Internship Program at InternNova.
 
