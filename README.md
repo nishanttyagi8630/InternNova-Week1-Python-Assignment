@@ -1,11 +1,5 @@
 <h1><b>🐍 InternNova Week 1 — Python Fundamentals for Data Analytics</b></h1><h2><b>A Practical Python Programming Assignment</b></h2>Data Analytics Internship Program @ InternNova
 
-"Python" (https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-"VS Code" (https://img.shields.io/badge/IDE-VS_Code-blue?logo=visualstudiocode&logoColor=white)
-"Data Analytics" (https://img.shields.io/badge/Domain-Data_Analytics-green)
-"Week 1" (https://img.shields.io/badge/Week-01-orange)
-"Completed" (https://img.shields.io/badge/Status-Completed-success)
-
 <hr><h1><b>📌 PROJECT OVERVIEW</b></h1>InternNova Week 1 — Python Fundamentals for Data Analytics is a collection of hands-on Python programs developed as part of the Data Analytics Internship Program at InternNova.
 
 Built from scratch using Python 3 and Visual Studio Code, this assignment focuses on developing a strong foundation in Python programming through practical, beginner-friendly exercises.
