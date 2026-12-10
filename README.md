@@ -141,7 +141,8 @@ Concepts Covered: Lists, dictionaries, loops, conditional statements, searching,
 Mini Project Goal: Apply fundamental Python concepts to build a practical, interactive console application.
 
 <hr><h1><b>📁 REPOSITORY STRUCTURE</b></h1>InternNova-Week1-Python-Assignment/
-│
+<pre>
+InternNova-Week1-Python-Assignment/
 ├── Task_1_Basics/
 │   └── task1_basics.py
 ├── Task_2_Data_Types/
@@ -157,10 +158,22 @@ Mini Project Goal: Apply fundamental Python concepts to build a practical, inter
 ├── Task_7_Collections/
 │   └── task7_collections.py
 ├── Task_8_File_Handling/
-│   └── task8_file_handling.py
+│   ├── task8_file_handling.py
+│   └── my_intro.txt
 ├── Task_9_Student_Management/
 │   └── task9_student_management.py
+├── Screenshots/
+│   ├── Task1_Output.png
+│   ├── Task2_Output.png
+│   ├── Task3_Output.png
+│   ├── Task4_Output.png
+│   ├── Task5_Output.png
+│   ├── Task6_Output.png
+│   ├── Task7_Output.png
+│   ├── Task8_Output.png
+│   └── Task9_Output.png
 └── README.md
+</pre>
 
 Note: Adjust filenames and folders if your actual repository differs.
 
