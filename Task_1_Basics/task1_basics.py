@@ -1,0 +1,7 @@
+print("Welcome to InternNova Internship Program!")  
+name = input("Enter your name: ")
+college = input("Enter your college name: ")
+branch = input("Enter your branch: ")
+print(f"Student Name: {name}")
+print(f"College: {college}")
+print(f"Branch: {branch}")
